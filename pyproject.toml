@@ -1,0 +1,46 @@
+[project]
+name = "power-notebook"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "attr>=0.3.2",
+    "dm-haiku>=0.0.14",
+    "flax>=0.10.6",
+    "gym>=0.26.2",
+    "ipython>=8.36.0",
+    "jax>=0.6.0",
+    "matplotlib>=3.10.1",
+    "optax>=0.2.4",
+    "pandas>=2.2.3",
+    "scipy>=1.15.2",
+    "seaborn>=0.13.2",
+    "simple-pytree>=0.2.2",
+    "tqdm>=4.67.1",
+    "tyro>=0.9.19",
+    "wandb>=0.19.10",
+]
+
+[tool.ruff]
+line-length = 120
+indent-width = 4
+target-version = "py311"
+
+[tool.ruff.lint]
+fixable = ["ALL"]
+dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[tool.pixi.tasks]
+session = { cmd = "vim empowerment.py +'call jukit#splits#output_and_history()'" }
+
